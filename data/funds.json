@@ -1,5 +1,5 @@
 {
-  "updateTime": "2026-12-05 21:39:11",
+  "updateTime": "2026-12-06 21:34:47",
   "totalCount": 4555,
   "funds": [
     {
@@ -136193,7 +136193,7 @@
       "riskReturnRating": "RR5",
       "sharpe1Y": -0.27424,
       "stdDev1Y": 38.6253221,
-      "lipperCategory": "環球新興市場股票",
+      "lipperCategory": "環球債券 美元",
       "setupDate": "2007-12-17",
       "assetsTWD_B": 0.0,
       "yearROI1": null,
@@ -136313,7 +136313,7 @@
       "riskReturnRating": "RR4",
       "sharpe1Y": 0.0,
       "stdDev1Y": 0.0,
-      "lipperCategory": "",
+      "lipperCategory": "環球股票",
       "setupDate": "2026-10-15",
       "assetsTWD_B": 0.0,
       "yearROI1": null,
@@ -136343,7 +136343,7 @@
       "riskReturnRating": "RR4",
       "sharpe1Y": 0.0,
       "stdDev1Y": 0.0,
-      "lipperCategory": "",
+      "lipperCategory": "環球股票",
       "setupDate": "2026-10-15",
       "assetsTWD_B": 0.0,
       "yearROI1": null,
@@ -136373,7 +136373,7 @@
       "riskReturnRating": "RR4",
       "sharpe1Y": 0.0,
       "stdDev1Y": 0.0,
-      "lipperCategory": "",
+      "lipperCategory": "環球股票",
       "setupDate": "2026-10-15",
       "assetsTWD_B": 0.0,
       "yearROI1": null,
