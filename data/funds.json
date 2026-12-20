@@ -1,5 +1,5 @@
 {
-  "updateTime": "2026-12-19 17:59:40",
+  "updateTime": "2026-12-20 18:05:03",
   "totalCount": 4554,
   "funds": [
     {
@@ -132593,7 +132593,7 @@
       "riskReturnRating": "RR4",
       "sharpe1Y": 0.1343028,
       "stdDev1Y": 15.1009617,
-      "lipperCategory": "",
+      "lipperCategory": "環球新興市場強勢貨幣債券",
       "setupDate": "2014-02-28",
       "assetsTWD_B": 0.0,
       "yearROI1": 7.39,
